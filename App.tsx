@@ -6,7 +6,6 @@ import Header from './components/Header';
 import Hero from './components/Hero';
 import Features from './components/Features';
 import HowItWorks from './components/HowItWorks';
-import Footer from './components/Footer';
 import AnalysisPage from './components/AnalysisPage';
 import InspirationVideo from './components/InspirationVideo';
 import SignInPage from './components/SignInPage';
@@ -90,7 +89,6 @@ const App: React.FC = () => {
           {page === 'analysis' && <AnalysisPage onBack={goToHome} />}
           {page === 'signin' && <SignInPage onBack={goToHome} />}
         </main>
-        <Footer />
       </div>
     </div>
   );

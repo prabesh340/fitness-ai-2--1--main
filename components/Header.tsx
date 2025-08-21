@@ -30,8 +30,8 @@ const Header: React.FC<HeaderProps> = ({ onGetStarted, onSignIn }) => {
       <div className="container mx-auto flex justify-between items-center">
         <div className="flex items-center space-x-2">
           <a href="/" className="flex items-center space-x-2">
-            <img src="/logo.png" alt="" className="w-12 rotate-[-25.5deg] r" />
-            <span className="text-4xl font-bold tracking-tight text-white">
+            <img src="/logo.png" alt="" className="w-12 rotate-[-25.5deg] opacity-50" />
+            <span className="text-4xl font-bold tracking-tight text-blue-300 opacity-80">
               Fitness AI
             </span>
           </a>
@@ -57,31 +57,7 @@ const Header: React.FC<HeaderProps> = ({ onGetStarted, onSignIn }) => {
             Sign In
           </a>
         </nav>
-        <button
-          onClick={onGetStarted}
-          className="hidden md:block bg-cyan-500 hover:bg-cyan-400 text-slate-900 font-bold py-2 px-4 rounded-lg shadow-lg shadow-cyan-500/20 transition-all duration-300 transform hover:scale-105"
-        >
-          Get Started
-        </button>
-        <button
-          className="md:hidden text-slate-200 z-50"
-          onClick={() => setIsMenuOpen(!isMenuOpen)}
-        >
-          <svg
-            className="w-6 h-6"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-            xmlns="http://www.w3.org/2000/svg"
-          >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth="2"
-              d={isMenuOpen ? "M6 18L18 6M6 6l12 12" : "M4 6h16M4 12h16m-7 6h7"}
-            ></path>
-          </svg>
-        </button>
+       
       </div>
       {/* Mobile Menu */}
       <div

@@ -18,7 +18,7 @@ const Hero: React.FC<HeroProps> = ({ onGetStarted }) => {
           <div className="mt-8 flex flex-col items-center animate-fadeInUp" style={{ animationDelay: '0.6s' }}>
             <button
               onClick={onGetStarted}
-              className="bg-cyan-500 hover:bg-cyan-400 text-slate-900 font-bold py-4 px-10 rounded-lg shadow-lg shadow-cyan-500/30 transition-all duration-300 transform hover:scale-105 text-lg"
+              className="bg-blue-300 hover:bg-blue-400 text-slate-900 font-bold py-4 px-10 rounded-lg shadow-lg shadow-cyan-500/30 transition-all duration-300 transform hover:scale-105 text-lg"
             >
               Get Started
             </button>

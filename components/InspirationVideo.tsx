@@ -24,7 +24,7 @@ const InspirationVideo: React.FC = () => {
       <div className="relative z-20 flex items-center justify-center h-full">
         <div className="text-center p-4">
           <h2 className={`text-3xl md:text-5xl font-extrabold text-white leading-tight tracking-tighter drop-shadow-lg scroll-reveal ${isVisible ? 'is-visible' : ''}`}>
-            Engineered For <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-fuchsia-500">Peak Performance</span>
+            Engineered For <span className="text-transparent bg-clip-text bg-gradient-to-r from-slate-300 via-cyan-400 to-blue-500">Peak Performance</span>
           </h2>
         </div>
       </div>
